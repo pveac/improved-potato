@@ -1,0 +1,27 @@
+{
+    "name": "name/test",
+    "type": "project",
+    "autoload": {
+        "psr-4": {
+            "Name\\Test\\": "src/"
+        }
+    },
+    "authors": [
+        {
+            "name": "Abashev Maksim",
+            "email": "pizdc72@gmail.com"
+        }
+    ],
+    "repositories": [
+        {
+            "type": "vcs",
+            "url": "https://github.com/pveac/plib"
+        }
+    ],
+    "require": {
+        "name/plib": "dev-main"
+    },
+    "minimum-stability": "dev",
+    "prefer-stable": true
+}
+

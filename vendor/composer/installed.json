@@ -1,0 +1,46 @@
+{
+    "packages": [
+        {
+            "name": "name/plib",
+            "version": "dev-main",
+            "version_normalized": "dev-main",
+            "source": {
+                "type": "git",
+                "url": "https://github.com/pveac/plib.git",
+                "reference": "6cdea5efdae7cdfa03eb439d2c00cea47dc5389b"
+            },
+            "dist": {
+                "type": "zip",
+                "url": "https://api.github.com/repos/pveac/plib/zipball/6cdea5efdae7cdfa03eb439d2c00cea47dc5389b",
+                "reference": "6cdea5efdae7cdfa03eb439d2c00cea47dc5389b",
+                "shasum": ""
+            },
+            "require-dev": {
+                "phpstan/phpstan": "^2.1",
+                "squizlabs/php_codesniffer": "^4.0"
+            },
+            "time": "2026-04-15T15:50:07+00:00",
+            "default-branch": true,
+            "type": "library",
+            "installation-source": "dist",
+            "autoload": {
+                "psr-4": {
+                    "Name\\Plib\\": "src/"
+                }
+            },
+            "authors": [
+                {
+                    "name": "Abashev Maksim",
+                    "email": "pizdc72@gmail.com"
+                }
+            ],
+            "support": {
+                "source": "https://github.com/pveac/plib/tree/main",
+                "issues": "https://github.com/pveac/plib/issues"
+            },
+            "install-path": "../name/plib"
+        }
+    ],
+    "dev": true,
+    "dev-package-names": []
+}
